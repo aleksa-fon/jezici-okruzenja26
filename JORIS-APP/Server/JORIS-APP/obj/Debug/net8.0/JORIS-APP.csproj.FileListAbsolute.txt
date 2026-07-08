@@ -1,0 +1,101 @@
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\appsettings.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\JORIS-APP.staticwebassets.endpoints.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\JORIS-APP.exe
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\JORIS-APP.deps.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\JORIS-APP.runtimeconfig.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\JORIS-APP.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\JORIS-APP.pdb
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.csproj.AssemblyReference.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.AssemblyInfoInputs.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.AssemblyInfo.cs
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.csproj.CoreCompileInputs.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\scopedcss\bundle\JORIS-APP.styles.css
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.csproj.Up2Date
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\refint\JORIS-APP.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.pdb
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\JORIS-APP.genruntimeconfig.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\JORIS-APP\obj\Debug\net8.0\ref\JORIS-APP.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\appsettings.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.staticwebassets.endpoints.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.exe
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.deps.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.runtimeconfig.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.pdb
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.csproj.AssemblyReference.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.AssemblyInfoInputs.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.AssemblyInfo.cs
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.csproj.CoreCompileInputs.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\scopedcss\bundle\JORIS-APP.styles.css
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.csproj.Up2Date
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\refint\JORIS-APP.dll
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.pdb
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.genruntimeconfig.cache
+C:\Users\Natalija\OneDrive\Радна површина\FON\JORIS\Priprema za prvi kolokvijum - vezbanje\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\ref\JORIS-APP.dll
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\appsettings.json
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.staticwebassets.endpoints.json
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.exe
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.deps.json
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.runtimeconfig.json
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.dll
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\JORIS-APP.pdb
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.csproj.AssemblyReference.cache
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.AssemblyInfoInputs.cache
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.AssemblyInfo.cs
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.csproj.CoreCompileInputs.cache
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\scopedcss\bundle\JORIS-APP.styles.css
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.csproj.Up2Date
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.dll
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\refint\JORIS-APP.dll
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.pdb
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\JORIS-APP.genruntimeconfig.cache
+C:\Users\aleks\Desktop\FON\JEZICI I OKRUŽENJA ZA RAZVOJ IS\NATALIJA_JORIS\JORIS-APP\Server\JORIS-APP\obj\Debug\net8.0\ref\JORIS-APP.dll

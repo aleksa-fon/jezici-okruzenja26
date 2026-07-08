@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\asp.net core\\06. nedelja - ASP.NET Core\\StudentWebAPI\\StudentWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0F80B841-B769-4F0E-8BDA-CDFAC3CCA4D5}|StudentWebAPI\\StudentWebAPI.csproj|c:\\users\\aleks\\desktop\\fon\\jezici i okru\u017Eenja za razvoj is\\asp.net core\\06. nedelja - asp.net core\\studentwebapi\\studentwebapi\\studentwebapi\\repositories\\inmemoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F80B841-B769-4F0E-8BDA-CDFAC3CCA4D5}|StudentWebAPI\\StudentWebAPI.csproj|solutionrelative:studentwebapi\\repositories\\inmemoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F80B841-B769-4F0E-8BDA-CDFAC3CCA4D5}|StudentWebAPI\\StudentWebAPI.csproj|c:\\users\\aleks\\desktop\\fon\\jezici i okru\u017Eenja za razvoj is\\asp.net core\\06. nedelja - asp.net core\\studentwebapi\\studentwebapi\\studentwebapi\\repositories\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F80B841-B769-4F0E-8BDA-CDFAC3CCA4D5}|StudentWebAPI\\StudentWebAPI.csproj|solutionrelative:studentwebapi\\repositories\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F80B841-B769-4F0E-8BDA-CDFAC3CCA4D5}|StudentWebAPI\\StudentWebAPI.csproj|c:\\users\\aleks\\desktop\\fon\\jezici i okru\u017Eenja za razvoj is\\asp.net core\\06. nedelja - asp.net core\\studentwebapi\\studentwebapi\\studentwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F80B841-B769-4F0E-8BDA-CDFAC3CCA4D5}|StudentWebAPI\\StudentWebAPI.csproj|solutionrelative:studentwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F80B841-B769-4F0E-8BDA-CDFAC3CCA4D5}|StudentWebAPI\\StudentWebAPI.csproj|c:\\users\\aleks\\desktop\\fon\\jezici i okru\u017Eenja za razvoj is\\asp.net core\\06. nedelja - asp.net core\\studentwebapi\\studentwebapi\\studentwebapi\\modeli\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F80B841-B769-4F0E-8BDA-CDFAC3CCA4D5}|StudentWebAPI\\StudentWebAPI.csproj|solutionrelative:studentwebapi\\modeli\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\asp.net core\\06. nedelja - ASP.NET Core\\StudentWebAPI\\StudentWebAPI\\StudentWebAPI\\Repositories\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "StudentWebAPI\\Repositories\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\asp.net core\\06. nedelja - ASP.NET Core\\StudentWebAPI\\StudentWebAPI\\StudentWebAPI\\Repositories\\IStudentRepository.cs",
+              "RelativeToolTip": "StudentWebAPI\\Repositories\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T14:44:08.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InMemoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\asp.net core\\06. nedelja - ASP.NET Core\\StudentWebAPI\\StudentWebAPI\\StudentWebAPI\\Repositories\\InMemoryRepository.cs",
+              "RelativeDocumentMoniker": "StudentWebAPI\\Repositories\\InMemoryRepository.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\asp.net core\\06. nedelja - ASP.NET Core\\StudentWebAPI\\StudentWebAPI\\StudentWebAPI\\Repositories\\InMemoryRepository.cs",
+              "RelativeToolTip": "StudentWebAPI\\Repositories\\InMemoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T14:43:57.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\asp.net core\\06. nedelja - ASP.NET Core\\StudentWebAPI\\StudentWebAPI\\StudentWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "StudentWebAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\asp.net core\\06. nedelja - ASP.NET Core\\StudentWebAPI\\StudentWebAPI\\StudentWebAPI\\Program.cs",
+              "RelativeToolTip": "StudentWebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T14:43:50.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\asp.net core\\06. nedelja - ASP.NET Core\\StudentWebAPI\\StudentWebAPI\\StudentWebAPI\\Modeli\\Student.cs",
+              "RelativeDocumentMoniker": "StudentWebAPI\\Modeli\\Student.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\asp.net core\\06. nedelja - ASP.NET Core\\StudentWebAPI\\StudentWebAPI\\StudentWebAPI\\Modeli\\Student.cs",
+              "RelativeToolTip": "StudentWebAPI\\Modeli\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-30T14:31:09.462Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

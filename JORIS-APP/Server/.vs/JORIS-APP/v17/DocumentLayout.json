@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1E2746-BD13-4291-A86A-3A5A4FD5B525}|JORIS-APP\\JORIS-APP.csproj|c:\\users\\aleks\\desktop\\fon\\jezici i okru\u017Eenja za razvoj is\\natalija_joris\\joris-app\\server\\joris-app\\controllers\\opremacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1E2746-BD13-4291-A86A-3A5A4FD5B525}|JORIS-APP\\JORIS-APP.csproj|solutionrelative:joris-app\\controllers\\opremacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1E2746-BD13-4291-A86A-3A5A4FD5B525}|JORIS-APP\\JORIS-APP.csproj|c:\\users\\aleks\\desktop\\fon\\jezici i okru\u017Eenja za razvoj is\\natalija_joris\\joris-app\\server\\joris-app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1E2746-BD13-4291-A86A-3A5A4FD5B525}|JORIS-APP\\JORIS-APP.csproj|solutionrelative:joris-app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1E2746-BD13-4291-A86A-3A5A4FD5B525}|JORIS-APP\\JORIS-APP.csproj|c:\\users\\aleks\\desktop\\fon\\jezici i okru\u017Eenja za razvoj is\\natalija_joris\\joris-app\\server\\joris-app\\repositories\\opremarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1E2746-BD13-4291-A86A-3A5A4FD5B525}|JORIS-APP\\JORIS-APP.csproj|solutionrelative:joris-app\\repositories\\opremarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1E2746-BD13-4291-A86A-3A5A4FD5B525}|JORIS-APP\\JORIS-APP.csproj|c:\\users\\aleks\\desktop\\fon\\jezici i okru\u017Eenja za razvoj is\\natalija_joris\\joris-app\\server\\joris-app\\models\\oprema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1E2746-BD13-4291-A86A-3A5A4FD5B525}|JORIS-APP\\JORIS-APP.csproj|solutionrelative:joris-app\\models\\oprema.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1E2746-BD13-4291-A86A-3A5A4FD5B525}|JORIS-APP\\JORIS-APP.csproj|c:\\users\\aleks\\desktop\\fon\\jezici i okru\u017Eenja za razvoj is\\natalija_joris\\joris-app\\server\\joris-app\\repositories\\iopremarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1E2746-BD13-4291-A86A-3A5A4FD5B525}|JORIS-APP\\JORIS-APP.csproj|solutionrelative:joris-app\\repositories\\iopremarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OpremaController.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\JORIS-APP\\Controllers\\OpremaController.cs",
+              "RelativeDocumentMoniker": "JORIS-APP\\Controllers\\OpremaController.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\JORIS-APP\\Controllers\\OpremaController.cs",
+              "RelativeToolTip": "JORIS-APP\\Controllers\\OpremaController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAkwDcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T21:37:54.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OpremaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\JORIS-APP\\Repositories\\OpremaRepository.cs",
+              "RelativeDocumentMoniker": "JORIS-APP\\Repositories\\OpremaRepository.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\JORIS-APP\\Repositories\\OpremaRepository.cs",
+              "RelativeToolTip": "JORIS-APP\\Repositories\\OpremaRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T21:26:27.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IOpremaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\JORIS-APP\\Repositories\\IOpremaRepository.cs",
+              "RelativeDocumentMoniker": "JORIS-APP\\Repositories\\IOpremaRepository.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\JORIS-APP\\Repositories\\IOpremaRepository.cs",
+              "RelativeToolTip": "JORIS-APP\\Repositories\\IOpremaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T21:25:28.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Oprema.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\JORIS-APP\\Models\\Oprema.cs",
+              "RelativeDocumentMoniker": "JORIS-APP\\Models\\Oprema.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\JORIS-APP\\Models\\Oprema.cs*",
+              "RelativeToolTip": "JORIS-APP\\Models\\Oprema.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T21:24:52.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\JORIS-APP\\Program.cs",
+              "RelativeDocumentMoniker": "JORIS-APP\\Program.cs",
+              "ToolTip": "C:\\Users\\aleks\\Desktop\\FON\\JEZICI I OKRU\u017DENJA ZA RAZVOJ IS\\NATALIJA_JORIS\\JORIS-APP\\Server\\JORIS-APP\\Program.cs",
+              "RelativeToolTip": "JORIS-APP\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T11:43:22.433Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+#red-inv{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+#tabela-area{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+table{
+    width: 100%;
+    padding: 10px;
+}
+
+th{
+    color: grey;
+}
+
+td, th {
+    text-align: left;
+}
+
+section{
+    background-color: rgb(214, 215, 239);
+    padding: 2px;
+    margin: 30px;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(71, 44, 107);
+    margin: 5px;
+    padding: 2px;
+    border-radius: 10px;
+}
+
+h3{
+    color: white;
+}
+
+#prvi{
+    display: flex;
+    flex-direction: row;
+    gap: 10%;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+.box{
+    color: grey;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 8px grey;
+    padding: 10px;
+}
+
+.card{
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 1px 1px 8px grey;
+    padding: 20px;
+    margin: 10px;
+}
+
+#jedan{
+    color: grey;
+}
+
+input{
+    border-color: rgb(220, 220, 220);
+}
+
+#oprema-form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#drugi{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+#opis-div{
+    display: flex;
+    flex-direction: column;
+    gap: 20%;
+}
+
+#tip-opreme{
+    padding: 10px;
+    width: 30%;
+}
+
+.plava-dugmad{
+    padding: 15px;
+    border-radius: 30px;
+    border-color: 0.5px solid rgb(71, 44, 107);
+    background-color: rgb(179, 198, 234);
+    color: rgb(71, 44, 107);
+    font-weight: bold;
+}
+
+#reset{
+    padding: 15px;
+    border-radius: 30px;
+    border-color: 0.5px solid rgb(71, 44, 107);
+    color: rgb(71, 44, 107);
+    font-weight: bold;
+}
+
+.plava-dugmad:hover, #reset:hover{
+    transform: scale(1.1);
+    transition: transform 0.5s ease;
+    cursor: pointer;
+}
+
+.zaduzi {
+    padding: 15px;
+    border-radius: 10px;
+    border-color: 0.5px solid rgb(71, 44, 107);
+    background-color: rgb(179, 198, 234);
+    color: rgb(71, 44, 107);
+    font-weight: bold;
+}
+
+.zaduzi:hover {
+    transform: scale(1.1);
+    transition: transform 0.2s;
+}
+
+.zaduzeno{
+    padding: 15px;
+    border-radius: 10px;
+    border-color: 0.5px solid rgba(71, 44, 107, 0.475);
+    background-color: rgba(179, 198, 234, 0.5);
+    color: rgba(71, 44, 107, 0.466);
+    font-weight: bold;
+}
+
+.zaduzena{
+    text-align: center;
+    background-color: rgb(210, 80, 80);
+    border-radius: 30px;
+    border-color: 0.5px solid red;
+    color: rgb(84, 17, 17);
+    box-sizing: border-box;
+}
+
+.slobodna{
+    text-align: center;
+    background-color: rgb(125, 213, 125);
+    border-radius: 30px;
+    border-color: 0.5px solid rgb(1, 67, 1);
+    color: rgb(9, 59, 9);
+    box-sizing: border-box;
+}
+
+.zaduzena, .slobodna{
+    padding: 2px 8px;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.ima-datum{
+    padding: 2px 8px;
+    text-align: center;
+    background-color: rgb(212, 184, 71);
+    border-radius: 30px;
+    border-color: 0.5px solid rgb(129, 109, 31);
+    color: rgb(129, 109, 31);
+    box-sizing: border-box;
+}

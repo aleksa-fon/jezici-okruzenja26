@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <section>
+        <div class="title">
+            <h3>Dodaj novu opremu</h3>
+        </div>
+        <div class="card" id="jedan">
+            <form id="oprema-form">
+                <div id="prvi">
+                    <div>
+                        <label for="nazivOpreme">Naziv opreme</label>
+                        <input type="text" name="nazivOpreme" id="naziv-opreme" required min="3" max="50">
+                    </div>
+                    <div>
+                        <label for="serijskiBroj">SerijskiBroj</label>
+                        <input type="number" name="serijskiBroj" id="serijski-broj" required min="10000" max="99999">
+                    </div>
+                </div>
+                <div id="drugi">
+                    <div id="opis-div">
+                        <label for="opis">Opis</label>
+                        <textarea name="opis" id="opis" rows="3" cols="30"></textarea>
+                    </div>
+                    <div>
+                        <label for="tipopreme">Tip opreme</label>
+                        <select name="tipOpreme" id="tip-opreme" required>
+                            <option value="">Izaberite....</option>
+                            <option value="IT oprema">IT oprema</option>
+                            <option value="Laboratorijska oprema">Laboratorijska oprema</option>
+                            <option value="Kancelarijski inventar">Kancelarijski inventar</option>
+                            <option value="Industrijska oprema">Industrijska oprema</option>
+                        </select>
+                    </div>
+                    <div>
+                        <button type="submit" id="sacuvaj-opremu" class="plava-dugmad">Sacuvaj opremu</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section>
+        <div class="title">
+            <h3>FONInventory</h3>
+        </div>
+        <div id="red-inv" >
+            <div class="box">
+                <label for="nazivOpreme">Naziv</label>
+                <input type="text" name="nazivOpreme" id="naziv-opreme-inv">
+            </div>
+                <div class="box">
+                    <label for="tipOpreme">Tip opreme</label>
+                    <select name="tipOpreme" id="tip-opreme-inv" placeholder>
+                        <option value="">Izaberite....</option>
+                        <option value="IT oprema">IT oprema</option>
+                        <option value="Laboratorijska oprema">Laboratorijska oprema</option>
+                        <option value="Kancelarijski inventar">Kancelarijski inventar</option>
+                        <option value="Industrijska oprema">Industrijska oprema</option>
+                    </select>
+                </div>
+                <div class="box">
+                    <label for="datumZad">Datum zaduzivanja</label>
+                    <input type="date" name="datumZaduzenja" id="datum-zad-inv">
+                </div>
+                <button type="submit" id="filter" class="plava-dugmad">Primeni filter</button>
+                <button type="reset" id="reset">Reset</button>
+        </div>
+
+            <div id="tabela-area" class="card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Naziv</th>
+                            <th>Serijski broj</th>
+                            <th>Opis</th>
+                            <th>Tip</th>
+                            <th>Status</th>
+                            <th>Datum zaduzivanja</th>
+                            <th class="akcije-kolona"></th>
+                        </tr>
+                    </thead>
+                    <tbody  id="oprema-table">
+                        
+                    </tbody>
+                </table>
+            </div>
+    </section>
+
+
+    <script src="scripts.js"></script>
+</body>
+</html>

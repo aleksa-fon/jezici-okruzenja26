@@ -1,0 +1,90 @@
+[
+  {
+    "ContainingType": "JORIS_APP.Controllers.OpremaController",
+    "Method": "DodajOpremu",
+    "RelativePath": "api/Oprema/dodaj-opremu",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "oprema",
+        "Type": "JORIS_APP.Models.Oprema",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "JORIS_APP.Controllers.OpremaController",
+    "Method": "FiltrirajOpremu",
+    "RelativePath": "api/Oprema/vrati-filtrirano/{searchNaziv}/{searchTip}/{searchDatum}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "searchNaziv",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "searchTip",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "searchDatum",
+        "Type": "System.DateTime",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[JORIS_APP.Models.Oprema, JORIS-APP, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "JORIS_APP.Controllers.OpremaController",
+    "Method": "VratiSvuOpremu",
+    "RelativePath": "api/Oprema/vrati-sve",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[JORIS_APP.Models.Oprema, JORIS-APP, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "JORIS_APP.Controllers.OpremaController",
+    "Method": "ZaduziOpremu",
+    "RelativePath": "api/Oprema/zaduzi-opremu/{serijskiBroj}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "serijskiBroj",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

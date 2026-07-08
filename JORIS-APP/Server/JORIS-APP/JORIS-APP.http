@@ -1,0 +1,6 @@
+@JORIS_APP_HostAddress = http://localhost:5145
+
+GET {{JORIS_APP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
